@@ -1,1 +1,1 @@
-Sitemap: https://costas.quarto.pub/xenetica-psiquiatrica-idis/sitemap.xml
+Sitemap: https://costasjavier.github.io/XeneticaPsiquiatrica-IDIS/sitemap.xml
