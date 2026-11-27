@@ -3,6 +3,7 @@ project:
   
 website:
   title: "Xenética Psiquiátrica (IDIS)"
+  site-url: https://costasjavier.github.io/XeneticaPsiquiatrica-IDIS/
   navbar:
     left:
       - href: Inicio.qmd
