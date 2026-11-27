@@ -1,0 +1,21 @@
+---
+title: "Group Leader"
+---
+
+![](images/Costas_RIAPAd.png){width="8cm"}
+
+JAVIER COSTAS
+
+::: {layout-ncol="11"}
+[![](images/US-NLM-PubMed-Logo.svg.png){width="2cm" height="0.7cm" fig-align="left"}](https://www.ncbi.nlm.nih.gov/myncbi/1L9sizvx-5FQd/bibliography/public/)
+
+[![](images/Google_Scholar_blue_logo.png){width="1.5cm" height="1.6cm" fig-align="left\""}](https://scholar.google.com/citations?user=KwYu_I0AAAAJ&hl=en&oi=ao)
+
+[![](images/orcid-logo-01.webp){width="2cm" fig-align="left"}](https://orcid.org/0000-0003-0306-3990)
+
+[![](images/LinkedIn_icon.svg){width="1cm" fig-align="left"}](https://www.linkedin.com/in/javier-costas-661a4444)
+:::
+
+I obtained my PhD in Genetics in 2000 at the Universidade de Santiago de Compostela, studying the evolutionary history of endogenous retroviruses in both Drosophila and humans. Then, I joined the [Instituto de Biologia Molecular e Celular (IBMC)](https://www.ibmc.up.pt/), Universidade do Porto, as a postdoctoral researcher, working on the evolution of regulatory sequences in Drosophila. My work on these subjects gave rise to some publications in high-impact journals, such as *Science* or **Molecular Biology and Evolution**. By mid-2003, I joined the [Spanish National Genotyping Center (CeGen)](http://www.usc.es/cegen/) at the Universidade de Santiago de Compostela to lead a pilot study on genetics of mental disorders. From 2006 to 2011, I was a senior researcher under the **Isidro Parga Pondal program** at the [Fundación Pública Galega de Medicina Xenómica](http://fundacion.xenomica.org/). During this period, I got my first grant as a Principal Investigator (FIS call 2005), and established my own research group on genetics of psychiatric diseases. From 2012 to 2019, I am a senior researcher under the **Miguel Servet program** at the [Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS)](http://WWW.IDISANTIAGO.ES/). Currently, I am a Health Researcher at SERGAS, leading the Psychiatric Genetics Group at IDIS, a multidisciplinary research group formed by geneticists and clinical psychiatrists. Part of my research on psychiatric genetics has been published in high-impact journals, such as ***Nature**, **Molecular*** ***Psychiatry**,* or ***Biological Psychiatry**.* During these years, I have been acting as a Reviewer for many journals, such as **New England Journal of Medicine**, **Molecular Psychiatry, Schizophrenia Bulletin**, **Schizophrenia Research** or **Journal of Psychiatric Research**.
+
+I has published more than 100 scientific papers. A list of my publications can be found at [Google Scholar](https://scholar.google.com/citations?user=KwYu_I0AAAAJ&hl=en&oi=ao). You can find more information at my [ORCID page](http://orcid.org/0000-0003-0306-3990). You can e-mail me at **javier.costas\@usc.gal** or **javier.costas.costas\@sergas.es**.

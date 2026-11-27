@@ -1,0 +1,37 @@
+---
+title: "Proxectos financiados"
+---
+
+A investigación do noso grupo está financiada por institucións públicas, mediante convocatorias competitivas. A principal fonte de investigación é o [Instituto de Salud Carlos III](https://www.isciii.es/financiacion), contando tamén con financiación do [Plan Nacional sobre Drogas](https://pnsd.sanidad.gob.es/).
+
+![](images/axencias%20financiadoras.png)
+
+**Rede de Investigación en Atención Primaria en Adiccións.** Financiado por: Instituto de Salud Carlos III. Duración: 2025-2027. IP: Javier Costas (nodo), Marta Torrens (rede).
+
+**Estimas de riscos polixénicos baseadas en factores latentes con coherencia biolóxica identificados a partires de susceptibilidade xenética compartida: aplicacións en trastornos psiquiátricos.** Financiado por: Instituto de Salud Carlos III. Duración: 2024-2026. IP: Javier Costas.
+
+**Diferenzas en susceptibilidade xenética a trastornos por uso de alcol en función do sexo/xénero: implicacións en tratamento e pronóstico.** Financiado por Plan Nacional sobre Drogas. Duración: 2023-2024. IP: Javier Costas.
+
+**Rede de Investigación en Atención Primaria en Adiccións.** Financiado por: Instituto de Salud Carlos III. Duración: 2022-2024. IP: Javier Costas (nodo), Marta Torrens (rede).
+
+**Search for a genomic marker of neurodevelopmental impairment in psychiatric disorders based on the neurodevelopmental continuum model and placental physiology.** Financiado por: Instituto de Salud Carlos III. Duración: 2021-2023. IP: Javier Costas.
+
+**A genomic and epigenomic approach to the association between tobacco and schizophrenia.** Financiado por: Instituto de Salud Carlos III. Duración: 2018-2020. IP: Javier Costas.
+
+**Contribution of common polygenic variation to prediction of alcohol dependence risk.** Financiado por: Plan Nacional sobre Drogas. Duración: 2015-2017. IP: Javier Costas.\
+
+**Polygenic risk to develop schizophrenia from spatio-temporal coexpresssion modules in brain: clinical and** **etiopathological implications**. Financiado por: Instituto de Salud Carlos III. Duración: 2015-2017. IP: Javier Costas.\
+
+**AGES: genes and environment in Schizohprenia.** Financiado por: Comunidad de Madrid. Duración: 2012-2015. IP: Celso Arango.\
+
+**Identification of risk variants in promoter regions of genes associated with schizophrenia by means of high throughput next generation sequencing technologies**. Financiado por: Instituto de Salud Carlos III. Duración: 2012-2014. IP: Javier Costas.\
+
+**Comparative study on the evolution of cognitive performance in relation to nicotine in patients with schizophrenia**. Financiado por: Instituto de Salud Carlos III. Duración: 2012-2014. IP: Susana Al-Halabí.\
+
+**Exome sequencing of schizophrenic patients with microdeletions and microduplications conferring high risk of schizophrenia and other neurodevelopmental disorders**. Financiado por: Instituto de Salud Carlos III. Duración: 2012-2014. IP: Javier Costas.\
+
+**Search for rare variants of susceptibility to schizophrenia thruogh the analysis of nsSNPs in proteins involved in synaptic transmission and central nervous system develpment**. Financiado por: Instituto de Salud Carlos III. Duración: 2009-2011. IP: Javier Costas.\
+
+**Search for rare variants of susceptibility to schizophrenia thruogh the analysis of nsSNPs in DISC1 and its interactome**. Financiado por: Xunta de Galicia. Duración: 2008-2011. IP: Javier Costas.\
+
+**The common variant/common disease hypothesis in psychiatry: identification of functional polymorphisms in candidate genes by detection of alleles subject to natural selection in the recent human evolutionary history**. Financiado por: Instituto de Salud Carlos III. Duración: 2006-2008. IP: Javier Costas.

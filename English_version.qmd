@@ -1,0 +1,15 @@
+---
+title: ""
+---
+
+![](images/banner_grupo_grande.png)
+
+Welcome to the webpage of the **Psychiatric Genetics Group** at Health Research Institute of Santiago de Compostela!
+
+[About](about.qmd)
+
+[Group leader](MainResearcher.qmd)
+
+[Publications](Publications.qmd)
+
+[Research topics](ResearchTopics.qmd)

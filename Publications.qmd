@@ -1,0 +1,7 @@
+---
+title: "Publications"
+---
+
+![](images/banner_grupo_grande.png)
+
+[Here](https://pubmed.ncbi.nlm.nih.gov/collections/53973640/?sort=pubdate), you can see the publications of the group in PubMed.

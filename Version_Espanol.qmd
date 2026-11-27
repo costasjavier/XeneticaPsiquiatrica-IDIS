@@ -1,0 +1,15 @@
+---
+title: ""
+---
+
+![](images/banner_grupo_grande.png)
+
+Bienvenido/a a la versión en español de la página del **Grupo de Genética Psiquiátrica** del Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS).
+
+*Página en construcción*
+
+[Sobre nosotros](sobre_nosotros.qmd)
+
+[Divulgación](Divulgacion_ESP.qmd)
+
+[![](images/logo_IDIS_2020-01.avif){width="5cm" fig-align="center"}](https://www.idisantiago.es/)

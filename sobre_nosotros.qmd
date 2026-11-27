@@ -1,0 +1,25 @@
+---
+title: "Presentación"
+---
+
+![](images/banner_grupo_grande.png)
+
+Los trastornos psiquiátricos son muy comunes en la población y suponen una carga significativa para los pacientes y sus familias, ya que suelen ser crónicos y recurrentes. El origen de los trastornos psiquiátricos implica múltiples factores biológicos, psicológicos y sociales, todos ellos relevantes. El **grupo de Genética Psiquiátrica del Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS)**, dirigido por **Javier Costas**, se centra en el estudio de los factores biológicos, concretamente los genéticos, que aumentan la susceptibilidad individual a padecer un trastorno psiquiátrico. La principal contribución a la susceptibilidad genética se debe a numerosas variantes comunes en el genoma con un efecto individual muy bajo sobre el riesgo, aunque también existen variantes de susceptibilidad poco frecuentes, que pueden tener un efecto mayor. Debido al efecto muy limitado que cada variante común confiere sobre el riesgo de padecer un trastorno, su utilidad aislada en la predicción del riesgo es nula. Sin embargo, es posible estimar el riesgo genético individual de padecer un trastorno combinando las diferentes variantes en puntuaciones de riesgo poligénico. La identificación de factores genéticos y su interacción con factores ambientales permitirá una mejor comprensión de la base biológica de los trastornos mentales y mejorará el diagnóstico, el pronóstico y el tratamiento de los pacientes, gracias a la estratificación en subgrupos más homogéneos.
+
+Ahora que la medicina de precisión comienza a aplicarse a otras especialidades médicas, nuestro grupo de investigación busca garantizar que los pacientes con trastornos mentales puedan beneficiarse de la misma manera de la medicina genómica, contribuyendo así a erradicar la discriminación existente contra estas personas.
+
+El grupo de Genética Psiquiátrica forma parte de:
+
+[Red de Atención Primaria en Trastornos Adictivos (RIAPAd)](https://riapad.es/)
+
+[[Grupo de Medicina Xenómica]{.underline}](https://www.xenomica.eu/?lang=gl)
+
+[Psychiatric Genomics Consortium](https://pgc.unc.edu/)
+
+::: {layout-ncol="3"}
+[![](images/logo-riapad-.png){width="5cm" height="2cm"}](https://riapad.es/)
+
+[![](images/logoGMX-color.jpg){width="4cm" height="2.4cm"}](https://www.xenomica.eu/?lang=gl)
+
+[![](images/logo_PGC.png){width="4cm" height="1.5cm"}](https://pgc.unc.edu/)
+:::

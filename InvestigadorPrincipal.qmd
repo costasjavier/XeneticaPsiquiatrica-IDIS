@@ -1,0 +1,19 @@
+---
+title: "Javier Costas"
+---
+
+![](images/costas_circ-03.png){fig-align="center" width="8cm"}
+
+::: {layout-ncol="11"}
+[![](images/US-NLM-PubMed-Logo.svg.png){width="2cm" height="0.7cm" fig-align="left"}](https://www.ncbi.nlm.nih.gov/myncbi/1L9sizvx-5FQd/bibliography/public/)
+
+[![](images/Google_Scholar_blue_logo.png){width="1.5cm" height="1.6cm" fig-align="left\""}](https://scholar.google.com/citations?user=KwYu_I0AAAAJ&hl=en&oi=ao)
+
+[![](images/orcid-logo-01.webp){width="2cm" fig-align="left"}](https://orcid.org/0000-0003-0306-3990)
+
+[![](images/LinkedIn_icon.svg){width="1cm" fig-align="left"}](https://www.linkedin.com/in/javier-costas-661a4444)
+:::
+
+Doutoreime en xenética pola [[Universidade de Santiago de Compostela]{.underline}](https://www.usc.gal) no 2000, cun estudo sobre a historia evolutiva de retrovirus endóxenos en Drosophila e mais en humanos. Despois, incorporeime ao [[Instituto de Biologia Molecular e Celular (IBMC)]{.underline}](https://www.ibmc.up.pt/) Universidade do Porto, como investigador postdoutoral, traballando na evolución de secuencias reguladoras da expresión xénica en Drosophila. A mediados do 2003, pasei a formar parte do **Centro Nacional de Genotipado (CeGen)** no nodo de Santiago de Compostela, para liderar un proxecto piloto sobre xenética de trastornos mentais. De 2006 a 2011, desfrutei dun contrato do **programa Isidro Parga Pondal** (Xunta de Galicia) na [[Fundación Pública Galega de Medicina Xenómica]{.underline}](http://xenomica.sergas.gal/?idioma=ga/). Durante este periodo conseguín o meu primeiro proxecto como Investigador Principal (convocatoria FIS 2005) e constituín o meu propio grupo de investigación sobre xenética de doenzas mentais. Dende o 2012 ao 2019, fun investigador senior do **programa Miguel Servet** no [[Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS)]{.underline}](http://WWW.IDISANTIAGO.ES/). Actualmente son investigador sanitario no SERGAS, dirixindo o grupo de xenética psiquiátrica do IDIS, un grupo de investigación multidisciplinar formado por xenetistas e psiquiatras clínicos. Parte da miña investigación en psiquiatría xenética foi publicada en xornais de alto impacto como ***Nature***, ***Molecular Psychiatry,** ou **Biological Psychiatry***. Durante este tempo, viñen actiando de revisor de múltiples xornais, como **New England Journal of Medicine**, **Molecular Psychiatry, Schizophrenia Bulletin**, **Schizophrenia Research** ou **Journal of Psychiatric Research**.
+
+Son autor de mais de 100 publicacións científicas e investigador principal de máis de 10 proxectos de convocatorias públicas. Podes contactar comigo nestes enderezos electrónicos: **javier.costas\@usc.gal** ou **javier.costas.costas\@sergas.es**.

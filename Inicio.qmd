@@ -1,0 +1,25 @@
+---
+title: "Presentación"
+---
+
+![](images/banner_grupo_grande.png)
+
+    Os trastornos psiquiátricos son moi frecuentes na poboación e supoñen unha carga importante para os pacientes e a familia, xa que adoitan ser crónicos e recorrentes. A orixe dos trastornos psiquiátricos implica múltiples **factores biolóxicos, psicolóxicos e sociais**, todos eles de relevancia. O **grupo de Xenética Psiquiátrica do Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS)**, dirixido por **Javier Costas**, está centrado no estudo dos factores biolóxicos, en concreto dos factores xenéticos, que aumentan a susceptibilidade individual a sufrir un trastorno psiquiátrico. A principal contribución á **susceptibilidade xenética** débese a moitas **variantes comúns** ao longo do xenoma de moi baixo efecto individual sobre o risco, aínda que tamén existen **variantes raras** de susceptibilidade, que poden ter maior efecto. Debido ao moi limitado efecto sobre o risco de padecer un trastorno que confire cada variante común, a súa utilidade illada na predición de risco é nula. Porén, é posíbel estimar o risco xenético individual de padecer un trastorno combinando as diferentes variantes en puntuacións de **risco polixénico**. A identificación de factores xenéticos, e a súa interacción cos factores ambientais, permitirá comprender mellor a base biolóxica dos trastornos mentais, e mellorará o diagnóstico, o prognóstico e o manexo dos pacientes, como consecuencia da **estratificación** en subgrupos máis homoxéneos.
+
+Agora que a **medicina de precisión** comeza a aplicarse a outras especialidades médicas, o noso grupo de investigación procura que os pacientes con trastornos mentais poidan beneficiarse do mesmo xeito da **medicina xenómica**, contribuíndo a **erradicar a discriminación** existente cara a estas persoas.
+
+O grupo de Xenética Psiquiátrica forma parte de:
+
+[Red de Atención Primaria en Trastornos Adictivos (RIAPAd)](https://riapad.es/)
+
+[[Grupo de Medicina Xenómica]{.underline}](https://www.xenomica.eu/?lang=gl)
+
+[Psychiatric Genomics Consortium](https://pgc.unc.edu/)
+
+::: {layout-ncol="3"}
+[![](images/logo-riapad-.png){width="5cm" height="2cm"}](https://riapad.es/)
+
+[![](images/logoGMX-color.jpg){width="4cm" height="2.4cm"}](https://www.xenomica.eu/?lang=gl)
+
+[![](images/logo_PGC.png){width="4cm" height="1.5cm"}](https://pgc.unc.edu/)
+:::

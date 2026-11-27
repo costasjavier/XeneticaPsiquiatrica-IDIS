@@ -1,0 +1,32 @@
+project:
+  type: website
+  
+website:
+  title: "Xenética Psiquiátrica (IDIS)"
+  navbar:
+    left:
+      - href: Inicio.qmd
+        text: Presentación
+      - href: InvestigadorPrincipal.qmd 
+        text: Investigador principal
+      - LiñasInvestigacion.qmd
+      - Persoal.qmd
+      - Proxectos.qmd
+      - publicacions_nosas.qmd
+      - Teses.qmd
+      - Divulgacion.qmd
+      - novas.qmd
+      - href: English_version.qmd
+        text: ENG
+      - href: Version_Espanol.qmd
+        text: ESP
+      
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+editor: visual
+

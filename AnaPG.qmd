@@ -1,0 +1,11 @@
+---
+title: "Ana M. Pérez Gutiérrez"
+---
+
+![](images/ana_circ.png){width="10cm" fig-align="center"}
+
+Licencieime en Biotecnoloxía pola Universidade Pablo de Olavide (Sevilla) no ano 2013. Posteriormente, realicei o Máster en Biomedicina na Universidade de Granada (2013-2014), o que me permitiu incorporarme, como estudante, á Unidad de Genómica de *Centro de Investigación Genómica y Oncológica* (GENYO) de Granada. Formeime como técnico especialista en xenómica e continuei na Unidade ata agosto de 2018, cando comecei a especializarme na análise de datos xenómicos. Estudei o Máster en Bioinformática y Bioestatística pola Universitat Oberta de Catalunya (2018-2019). De febreiro a decembro de 2020 desenvolvín as miñas habilidades como bioinformática na Plataforma de Medicina Computacional da *Fundación Progreso y Salud* (FPS) en Sevilla.
+
+ En xaneiro de 2020 comecei un Contrato Predoutoral de Formación en Investigación (PFIS) do Instituto de Saúde Carlos III (ISCIII) no grupo de Psiquiatría Bioambiental do *Instituto de Investigación Biomédica de Granada* (ibs.GRANADA). Durante os meus anos como investigador predoutoral, centreime na xenética psiquiátrica, estudando concretamente os factores xenéticos compartidos entre a depresión e a obesidade. Ademais, realicei unha estancia de investigación no Department of Medical Epidemiology and Biostatistics (MEB) do Karolinska Institutet desde abril de 2022 ata xullo de 2022. Finalmente, obtiven o meu doutoramento. despois de defender a miña Tese titulada: "Depresión e obesidade: explorando o seu perfil xenético e funcional". Os principais resultados foron publicados en revistas de prestixio no campo da psiquiatría.
+
+ Despois de explorar o campo da xenética psiquiátrica, decidín continuar a miña carreira investigadora nesta área. En xuño de 2024 incorporeime ao grupo de Xenética Psiquiátrica do Instituto de Investigación Sanitaria de Santiago de Compostela (IDIS) como investigador posdoutoral para traballar na análise de datos xenómicos relacionados coa susceptibilidade xenética a adiccións ou fenotipos relacionados. O proxecto forma parte dunha rede colaborativa, a RIAPAd (*Red de Investigación en Atención Primaria en Adicciones*), financiada polo ISCIII, que ten como obxectivo o estudo das adiccións a alcol e drogas dende diferentes perspectivas.

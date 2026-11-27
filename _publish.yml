@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: 10b75624-db38-4805-b434-279882b1d54a
+      url: 'https://costas.quarto.pub/xenetica-psiquiatrica-idis'

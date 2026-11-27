@@ -1,0 +1,51 @@
+---
+title: "Persoal"
+---
+
+**Persoal actual**
+
+::: {layout-ncol="3"}
+[![Javier Costas (líder do grupo)](images/costas_circ-02.png){width="5cm"}](InvestigadorPrincipal.qmd)
+
+[![Fernando Facal (doutor, investigador clínico)](images/facal_circ-02.png){width="6cm"}](Facal.qmd)
+
+[![Ana M. Pérez Gutiérrez (doutora, postdoc IDIS)](images/ana_circ-01.png){width="5cm"}](AnaPG.qmd)
+
+[![Pablo Jácome (Investigador predoutoral Xunta de Galicia)](images/pablo_circ-01.png){width="4.5cm"}](Pablo.qmd)
+
+[![Mario Páramo (doutor, psiquiatra clínico)](images/mario_circ-01.png){width="5.2cm"}](Mario.qmd)
+
+[![Manuel Arrojo (doutor, psiquiatra clínico)](images/arrojo_circ-01.jpg){width="5cm"}](Manuel.qmd)
+:::
+
+**Antigos integrantes**
+
+Laila Al-Soufi
+
+Fernando Castro
+
+Javier González-Peñas
+
+Julio Rodríguez López
+
+Xaquín Gurriarán
+
+Noa Carrera
+
+José Javier Suárez Rama
+
+Maria de los Ángeles Suárez
+
+María Pouso
+
+Ramón Ramos-Ríos
+
+Luis Santomé
+
+Raquel Calvo
+
+Eduardo Paz
+
+Julio Brenlla
+
+Santiago Agra
